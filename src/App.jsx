@@ -1,13 +1,15 @@
 import "./App.css";
+import React, { useState } from "react";
 
 function App() {
+  const [message,setMessge] = useState("Greeting Message");
   return (
     <div className="App">
-      <div className="greeting-container">Greeting Message</div>
+      <div className="greeting-container" >{message}</div>
       <div className="buttons">
-        <button>สวัสดี!</button>
-        <button>Hi!</button>
-        <button>你好!</button>
+        <button onClick={()=>setMessge("สวัสดี!")}>สวัสดี!</button>
+        <button onClick={()=>setMessge("Hi!")}>Hi!</button>
+        <button onClick={()=>setMessge("你好!")}>你好!</button>
       </div>
     </div>
   );
